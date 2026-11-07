@@ -1,4 +1,5 @@
 name: Create Branch
+run-name: Create Branch - ${{ inputs.branch_name }}
 
 # Trigger via GitHub API (workflow_dispatch):
 #   POST /repos/{owner}/{repo}/actions/workflows/create-branch.yml/dispatches

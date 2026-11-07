@@ -10,7 +10,6 @@ public record AlgorithmExecutionResult(
     string TheoreticalAverageCaseBigO,
     string TheoreticalWorstCaseBigO);
 
-
 public static class BigOObservation
 {
     internal static string ClassifyObservedBigO(int inputSize, long comparisonCount)
